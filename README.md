@@ -45,37 +45,3 @@ Final-year Digital Science and Technology student at Mahidol University with exp
 
 </div>
 
-## GitHub Analytics
-
-<div align="center">
-
-<img width="54%" src="./profile/stats.svg" alt="GitHub Stats"/>
-<img width="40%" src="./profile/languages.svg" alt="Top Languages"/>
-
-</div>
-
-## Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=MxnlodyX&bg_color=050505&color=00BFFF&line=0077FF&point=FFFFFF&area=true&area_color=0047AB&hide_border=true&custom_title=Contribution%20Activity"/>
-
-</div>
-
-## Contribution Snake
-
-<div align="center">
-
-<img width="100%" src="https://raw.githubusercontent.com/MxnlodyX/MxnlodyX/output/github-contribution-grid-snake-dark.svg"/>
-
-</div>
-
----
-
-<div align="center">
-
-**Engineering is a continuous process of learning and building.**
-
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:0A1020,100:0047AB&height=120&section=footer"/>
