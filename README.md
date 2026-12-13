@@ -17,9 +17,8 @@
 
 Final-year Digital Science and Technology student at Mahidol University with experience in software engineering, AI-powered platforms, and software test automation.
 
-- Incoming **SDET Intern @ SCB**
-- Former **Software Engineer in Test Intern @ KBTG**
-- Interested in **Backend Engineering, System Design, and Software Architecture**
+- Incoming **Automation Engineer - SDET Intern @ SCB**
+- Former **Software Engineer Intern @ KBTG**
 - Currently exploring **Java, Spring Boot, and Go**
 
 ## Tech Stack
