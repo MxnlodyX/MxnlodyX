@@ -7,8 +7,8 @@
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-050505?style=for-the-badge&logo=linkedin&logoColor=00BFFF)](https://www.linkedin.com/in/wtnbcbh/)
-[![Email](https://img.shields.io/badge/EMAIL-050505?style=for-the-badge&logo=gmail&logoColor=00BFFF)](mailto:wattanachai.work@hotmail.com)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-050505?style=for-the-badge&logo=linkedin&logoColor=00BFFF)](https://www.linkedin.com/in/wattanachaibc/)
+[![Email](https://img.shields.io/badge/EMAIL-050505?style=for-the-badge&logo=gmail&logoColor=00BFFF)](mailto:wattanachai.bon@hotmail.com)
 [![Profile Views](https://komarev.com/ghpvc/?username=MxnlodyX&style=for-the-badge&color=0047AB)](https://github.com/MxnlodyX)
 
 </div>
